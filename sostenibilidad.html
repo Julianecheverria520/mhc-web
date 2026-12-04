@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gestión ambiental, comunidades y gobierno corporativo.">
+    <title>Sostenibilidad | MHC Ingeniería y Construcción</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <link rel="stylesheet" href="css/01-global.css">
+    <link rel="stylesheet" href="css/02-header.css">
+    <link rel="stylesheet" href="css/04-secciones.css">
+    <link rel="stylesheet" href="css/05-proyectos.css">
+    <link rel="stylesheet" href="css/06-contacto.css">
+    <link rel="stylesheet" href="css/07-empresa.css">
+    <link rel="stylesheet" href="css/08-biblioteca.css">
+</head>
+<body>
+    <header class="header scrolled">
+        <div class="container">
+            <a href="index.html" class="logo" aria-label="Inicio MHC">
+                <img src="assets/img/logo-mhc.png" alt="MHC Ingeniería y Construcción">
+            </a>
+            <nav class="navbar" aria-label="Navegación principal">
+                <ul class="nav-links">
+                    <li><a href="nosotros.html">MHC</a></li>
+                    <li><a href="proyectos.html">Proyectos</a></li>
+                    <li><a href="index.html#premios">Reconocimientos</a></li>
+                    <li><a href="capacidades.html">Capacidades</a></li>
+                    <li><a href="sostenibilidad.html" class="active" aria-current="page">Sostenibilidad</a></li>
+                </ul>
+            </nav>
+            <a href="pqrs.html" class="btn-header-outline">PQRS / Contacto</a>
+        </div>
+    </header>
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Sostenibilidad</h1>
+                <p>Gestión ambiental, comunidades y gobierno corporativo.</p>
+            </div>
+        </section>
+        <section id="resultados" class="editorial-section">
+            <div class="container editorial-grid">
+                <article>
+                    <h2>Gestión ambiental</h2>
+                    <p><strong>154 ejemplares de fauna nativa rescatados</strong> en la Concesión Costera. El caso también documenta el uso de pavimento con caucho reciclado cerca de dormideros de aves.</p>
+                </article>
+                <article>
+                    <h2>Comunidades y patrimonio</h2>
+                    <p><strong>Más de 150 personas de la zona vinculadas</strong> en la Concesión Costera. El brochure describe consulta previa, formación y arqueología preventiva, con actividades de prospección, rescate, monitoreo y divulgación.</p>
+                </article>
+                <article>
+                    <h2>Alcance y fuente</h2>
+                    <p>Resultados del caso Concesión Costera, reportados en el brochure corporativo de 2025, diapositivas 83–89. El brochure no especifica el periodo de medición de las dos cifras.</p>
+                    <p><a href="proyectos.html#gran-manglar">Ver la ficha de El Gran Manglar</a></p>
+                </article>
+            </div>
+        </section>
+        <section id="biblioteca" class="biblioteca" aria-labelledby="biblioteca-titulo">
+            <div class="container">
+                <header class="biblioteca-cabecera">
+                    <span class="biblioteca-etiqueta">Biblioteca digital</span>
+                    <h2 id="biblioteca-titulo">Libros e informes de sostenibilidad</h2>
+                    <p>Informes, guías de biodiversidad, planes de manejo y estudios técnicos de nuestros proyectos. Ábrelos para hojearlos como un libro o descárgalos en PDF.</p>
+                </header>
+                <div id="libro-destacado" class="libro-destacado"></div>
+                <div id="biblioteca-filtros" class="biblioteca-filtros" role="group" aria-label="Filtrar por categoría"></div>
+                <div id="estanteria" class="estanteria"></div>
+                <noscript><p>Activa JavaScript para ver la biblioteca.</p></noscript>
+            </div>
+        </section>
+        <section id="documentos" class="editorial-section">
+            <div class="container editorial-grid">
+                <article>
+                    <h2>Gobierno, políticas e informes</h2>
+                    <p>Los informes de sostenibilidad 2024 y 2025 están disponibles en la <a href="#biblioteca">biblioteca digital</a>. La publicación de políticas e indicadores corporativos está pendiente de revisión y aprobación.</p>
+                </article>
+                <article>
+                    <h2>Participación y contacto</h2>
+                    <p>El caso Concesión Costera documenta consulta previa y espacios de formación con comunidades. Consulta también el estado del canal de PQRS de MHC.</p>
+                    <p><a href="pqrs.html">Ir a PQRS / Contacto</a></p>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>MHC Ingeniería y Construcción · Bogotá D.C., Colombia</p>
+            <nav aria-label="Enlaces de pie de página">
+                <a href="sostenibilidad.html#biblioteca">Biblioteca</a>
+                <a href="sostenibilidad.html#documentos">Políticas e informes</a>
+                <a href="pqrs.html">PQRS / Contacto</a>
+            </nav>
+        </div>
+    </footer>
+
+    <dialog id="visor-libro" class="visor" aria-label="Visor de libros" tabindex="-1">
+        <div class="visor-barra">
+            <div class="visor-titulo"><strong></strong><span></span></div>
+            <div class="visor-herramientas">
+                <button type="button" class="visor-btn" data-accion="miniaturas" title="Ver todas las páginas" aria-label="Ver todas las páginas"><i class='bx bx-grid-alt'></i></button>
+                <button type="button" class="visor-btn" data-accion="lupa" title="Ampliar (doble clic)" aria-label="Ampliar página"><i class='bx bx-zoom-in'></i></button>
+                <button type="button" class="visor-btn ocultable" data-accion="pantalla" title="Pantalla completa" aria-label="Pantalla completa"><i class='bx bx-fullscreen'></i></button>
+                <button type="button" class="visor-btn" data-accion="compartir" title="Compartir enlace" aria-label="Compartir enlace"><i class='bx bx-share-alt'></i></button>
+                <a class="visor-btn descargar" href="#" download><i class='bx bx-download'></i><span>Descargar</span></a>
+                <button type="button" class="visor-btn cerrar" data-accion="cerrar" title="Cerrar (Esc)" aria-label="Cerrar visor"><i class='bx bx-x'></i></button>
+            </div>
+        </div>
+        <div class="visor-escenario">
+            <button type="button" class="visor-flecha prev" data-accion="prev" aria-label="Página anterior"><i class='bx bx-chevron-left'></i></button>
+            <div class="visor-libro"></div>
+            <button type="button" class="visor-flecha next" data-accion="next" aria-label="Página siguiente"><i class='bx bx-chevron-right'></i></button>
+            <div class="visor-miniaturas" aria-label="Páginas"></div>
+            <div class="visor-aviso" role="status"></div>
+        </div>
+        <div class="visor-pie">
+            <span class="visor-contador" aria-live="polite"></span>
+            <input type="range" class="visor-rango" min="0" value="0" aria-label="Ir a la página">
+            <span class="visor-pista">Arrastra la esquina o usa ← → para pasar las hojas</span>
+        </div>
+        <div class="visor-lupa">
+            <button type="button" class="visor-btn visor-lupa-cerrar" data-accion="cerrar-lupa" aria-label="Cerrar ampliación"><i class='bx bx-x'></i></button>
+            <div class="visor-lupa-hojas"></div>
+        </div>
+    </dialog>
+
+    <script src="js/vendor/page-flip.browser.js"></script>
+    <script src="js/datos-libros.js"></script>
+    <script src="js/biblioteca.js"></script>
+</body>
+</html>
