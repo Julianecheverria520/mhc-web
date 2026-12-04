@@ -69,6 +69,16 @@
     gap: 15px; 
 }
 
+.hero-buttons .btn-outline {
+    padding: 12px 24px;
+    border: 1px solid var(--white);
+    border-radius: 8px;
+    color: var(--white);
+    font-weight: 600;
+    text-decoration: none;
+}
+.hero-buttons .btn-outline:hover { background: var(--white); color: var(--text-main); }
+
 /* Indicadores inferiores del Slider */
 .hero-indicators {
     position: absolute; 

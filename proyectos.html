@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Obras públicas, concesiones y presencia de MHC en Colombia.">
+    <title>Proyectos | MHC Ingeniería y Construcción</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="css/01-global.css">
+    <link rel="stylesheet" href="css/02-header.css">
+    <link rel="stylesheet" href="css/04-secciones.css">
+    <link rel="stylesheet" href="css/05-proyectos.css">
+    <link rel="stylesheet" href="css/06-contacto.css">
+    <link rel="stylesheet" href="css/07-empresa.css">
+</head>
+<body>
+    <header class="header scrolled">
+        <div class="container">
+            <a href="index.html" class="logo" aria-label="Inicio MHC">
+                <img src="assets/img/logo-mhc.png" alt="MHC Ingeniería y Construcción">
+            </a>
+            <nav class="navbar" aria-label="Navegación principal">
+                <ul class="nav-links">
+                    <li><a href="nosotros.html">MHC</a></li>
+                    <li><a href="proyectos.html" class="active" aria-current="page">Proyectos</a></li>
+                    <li><a href="index.html#premios">Reconocimientos</a></li>
+                    <li><a href="capacidades.html">Capacidades</a></li>
+                    <li><a href="sostenibilidad.html">Sostenibilidad</a></li>
+                </ul>
+            </nav>
+            <a href="pqrs.html" class="btn-header-outline">PQRS / Contacto</a>
+        </div>
+    </header>
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Proyectos</h1>
+                <p>Obras públicas, concesiones y presencia de MHC en Colombia.</p>
+            </div>
+        </section>
+        <section id="proyectos" class="portfolio-section">
+            <div class="container portfolio-layout">
+
+                <div class="portfolio-text">
+                    <span class="seccion-etiqueta">PROYECTOS DESTACADOS</span>
+                    <h2>Obras destacadas</h2>
+                    <p>Ejecutamos proyectos de gran escala con altos estándares técnicos, de seguridad y sostenibilidad.</p>
+                </div>
+
+                <div class="portfolio-carousel" id="portfolio-contenedor">
+                    <!-- Las tarjetas se inyectarán aquí dinámicamente desde JS -->
+                </div>
+
+            </div>
+        </section>
+        <section id="presencia" class="mapa-section">
+            <div class="container presencia-layout">
+
+                <div class="presencia-texto">
+                    <span class="seccion-etiqueta">PRESENCIA NACIONAL</span>
+                    <h2>Presencia en 11 departamentos</h2>
+                    <p>Departamentos de operación reportados en el brochure corporativo de 2025. Selecciona un departamento para acercar el mapa o un marcador para consultar la obra.</p>
+                    <a href="#mapa-colombia" class="btn-outline-dark"><i class='bx bx-map'></i> IR AL MAPA</a>
+                </div>
+
+                <div class="presencia-mapa">
+                    <div id="mapa-colombia" aria-label="Mapa interactivo de departamentos y obras destacadas en Colombia"></div>
+                    <ul class="mapa-leyenda" aria-label="Leyenda del mapa">
+                        <li><span class="leyenda-departamento" aria-hidden="true"></span> Departamento de operación</li>
+                        <li><span class="leyenda-obra" aria-hidden="true"></span> Obra destacada</li>
+                    </ul>
+                    <button id="mapa-vista-nacional" type="button" class="mapa-vista-nacional" aria-controls="mapa-colombia" disabled>Ver todo Colombia</button>
+                </div>
+
+                <div class="presencia-estadisticas">
+                    <h3>Departamentos de operación</h3>
+                    <ul class="departamentos-lista">
+                        <li><button type="button" data-departamento="CO-ANT" aria-controls="mapa-colombia" aria-pressed="false" disabled>Antioquia</button></li>
+                        <li><button type="button" data-departamento="CO-ATL" aria-controls="mapa-colombia" aria-pressed="false" disabled>Atlántico</button></li>
+                        <li><button type="button" data-departamento="CO-BOL" aria-controls="mapa-colombia" aria-pressed="false" disabled>Bolívar</button></li>
+                        <li><button type="button" data-departamento="CO-BOY" aria-controls="mapa-colombia" aria-pressed="false" disabled>Boyacá</button></li>
+                        <li><button type="button" data-departamento="CO-CAL" aria-controls="mapa-colombia" aria-pressed="false" disabled>Caldas</button></li>
+                        <li><button type="button" data-departamento="CO-CAS" aria-controls="mapa-colombia" aria-pressed="false" disabled>Casanare</button></li>
+                        <li><button type="button" data-departamento="CO-CUN" aria-controls="mapa-colombia" aria-pressed="false" disabled>Cundinamarca</button></li>
+                        <li><button type="button" data-departamento="CO-RIS" aria-controls="mapa-colombia" aria-pressed="false" disabled>Risaralda</button></li>
+                        <li><button type="button" data-departamento="CO-SAN" aria-controls="mapa-colombia" aria-pressed="false" disabled>Santander</button></li>
+                        <li><button type="button" data-departamento="CO-TOL" aria-controls="mapa-colombia" aria-pressed="false" disabled>Tolima</button></li>
+                        <li><button type="button" data-departamento="CO-VAC" aria-controls="mapa-colombia" aria-pressed="false" disabled>Valle del Cauca</button></li>
+                    </ul>
+                    <div id="mapa-obras" class="mapa-obras" aria-live="polite">
+                        <p>Selecciona un departamento para consultar las fichas disponibles.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <section id="gran-manglar" class="editorial-section">
+            <div class="container caso-layout">
+                <figure>
+                    <img src="assets/img/proyectos/CABA.jpeg" alt="Viaducto El Gran Manglar" loading="lazy">
+                    <figcaption>Concesión Costera · Cartagena, Bolívar</figcaption>
+                </figure>
+                <div class="caso-texto">
+                    <h2>Viaducto El Gran Manglar</h2>
+                    <h3>El reto</h3>
+                    <p>Construir sobre la Ciénaga de la Virgen, un ecosistema que hace parte de la ruta de aves migratorias.</p>
+                    <h3>El trabajo de ingeniería</h3>
+                    <p>El brochure presenta el diseño y la construcción del viaducto como parte de la Concesión Costera. En tramos cercanos a dormideros de aves se utilizó pavimento con caucho reciclado para reducir el impacto del ruido.</p>
+                    <h3>Resultados en el territorio</h3>
+                    <p>En el marco de la Concesión Costera se reportaron 154 ejemplares de fauna nativa rescatados y más de 150 personas de la zona vinculadas al proyecto.</p>
+                    <h3>Reconocimientos</h3>
+                    <p>La obra recibió el Premio Nacional de Ingeniería y el Premio Nacional Ambiental Germán Gómez Pinilla en 2019.</p>
+                    <p class="fuente-caso">Fuente: brochure corporativo MHC 2025, diapositivas 1, 84–88 y 93–94.</p>
+                    <a href="sostenibilidad.html#resultados">Consultar resultados de sostenibilidad</a>
+                </div>
+            </div>
+        </section>
+        <section id="avenida-68" class="editorial-section">
+            <div class="container editorial-grid">
+                <article>
+                    <h2>Avenida 68</h2>
+                    <p>Bogotá D.C. · Obra pública</p>
+                    <p>El brochure reporta un alcance de 7,88 km en los grupos 1, 2, 3 y 9. El alcance descrito incluye preconstrucción, construcción y mantenimiento.</p>
+                    <p class="fuente-caso">Fuente: brochure corporativo MHC 2025, diapositiva 62.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>MHC Ingeniería y Construcción · Bogotá D.C., Colombia</p>
+            <nav aria-label="Enlaces de pie de página">
+                <a href="sostenibilidad.html#documentos">Políticas e informes</a>
+                <a href="pqrs.html">PQRS / Contacto</a>
+            </nav>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/datos-proyectos.js"></script>
+    <script src="js/mapa-colombia.js"></script>
+    <script src="js/mapa.js"></script>
+    <script src="js/portafolio.js"></script>
+</body>
+</html>

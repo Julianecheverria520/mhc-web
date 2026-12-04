@@ -3,95 +3,127 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quiénes Somos - MHC Ingeniería y Construcción</title>
-    
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
-    
+    <meta name="description" content="Infraestructura para Colombia desde 1975.">
+    <title>Nuestra empresa | MHC Ingeniería y Construcción</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
     <link rel="stylesheet" href="css/01-global.css">
     <link rel="stylesheet" href="css/02-header.css">
-    <link rel="stylesheet" href="css/07-empresa.css"> <!-- Nuevo CSS para esta página -->
+    <link rel="stylesheet" href="css/04-secciones.css">
+    <link rel="stylesheet" href="css/05-proyectos.css">
+    <link rel="stylesheet" href="css/06-contacto.css">
+    <link rel="stylesheet" href="css/07-empresa.css">
 </head>
 <body>
-
-    <!-- ENCABEZADO (Idéntico al index) -->
     <header class="header scrolled">
         <div class="container">
-            <a href="index.html" class="logo"><img src="assets/img/logo-mhc.png" alt="MHC Logo"></a>
-            <nav class="navbar">
+            <a href="index.html" class="logo" aria-label="Inicio MHC">
+                <img src="assets/img/logo-mhc.png" alt="MHC Ingeniería y Construcción">
+            </a>
+            <nav class="navbar" aria-label="Navegación principal">
                 <ul class="nav-links">
-                    <li><a href="index.html">INICIO</a></li>
-                    <li><a href="nosotros.html" class="active">NOSOTROS</a></li>
-                    <li><a href="index.html#proyectos">PROYECTOS</a></li>
-                    <li><a href="index.html#presencia">PRESENCIA</a></li>
-                    <li><a href="index.html#contacto">PQR / CONTACTO</a></li>
+                    <li><a href="nosotros.html" class="active" aria-current="page">MHC</a></li>
+                    <li><a href="proyectos.html">Proyectos</a></li>
+                    <li><a href="index.html#premios">Reconocimientos</a></li>
+                    <li><a href="capacidades.html">Capacidades</a></li>
+                    <li><a href="sostenibilidad.html">Sostenibilidad</a></li>
                 </ul>
             </nav>
-            <a href="index.html#contacto" class="btn-header-outline"><i class='bx bx-message-rounded-dots'></i> PQR / CONTACTO</a>
+            <a href="pqrs.html" class="btn-header-outline">PQRS / Contacto</a>
         </div>
     </header>
-
     <main>
-        <!-- CABECERA DE LA PÁGINA (Hero corto) -->
         <section class="page-header">
             <div class="container">
-                <h1>Nuestra Empresa</h1>
-                <p>Conoce los principios, valores y políticas que rigen nuestro compromiso con el desarrollo de Colombia.</p>
+                <h1>Nuestra empresa</h1>
+                <p>Infraestructura para Colombia desde 1975.</p>
             </div>
         </section>
-
-        <!-- SECCIÓN DE POLÍTICAS CORPORATIVAS (Acordeones) -->
-        <section class="politicas-section">
+        <section class="empresa-perfil">
             <div class="container">
-                <div class="politicas-header">
-                    <h2>Políticas Corporativas</h2>
-                    <p>En MHC operamos bajo un estricto marco de integridad, respeto y calidad. Seleccione una política para leerla a continuación:</p>
+                <div class="empresa-resumen">
+                    <h2>Quiénes somos</h2>
+                    <p>MHC es una empresa colombiana establecida en 1975, con sede principal en Bogotá. Nuestra experiencia abarca autopistas, viaductos, túneles, presas, aeropuertos y obras para TransMilenio.</p>
+                </div>
+                <div class="empresa-proposito">
+                    <article>
+                        <h2>Misión</h2>
+                        <p>Desarrollar soluciones de ingeniería para el diseño, la construcción y la financiación de infraestructura vial en Colombia, con el compromiso de crear valor para la sociedad y el medio ambiente.</p>
+                    </article>
+                    <article>
+                        <h2>Visión a 2030</h2>
+                        <p>Continuar liderando la infraestructura vial en Colombia mediante la participación en obras públicas y asociaciones público-privadas que contribuyan al desarrollo regional, en armonía con el medio ambiente y las comunidades vecinas.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section id="historia" class="editorial-section">
+            <div class="container editorial-grid">
+                <article>
+                    <h2>Ingeniería civil desde 1975</h2>
+                    <p>La empresa se estableció en Colombia en 1975. Su trayectoria abarca presas, infraestructura vial, aeropuertos, túneles y proyectos de transporte masivo.</p>
+                    <p class="fuente-caso">Fuente: brochure corporativo MHC 2025, diapositivas 4–6.</p>
+                </article>
+            </div>
+        </section>
+        <section id="premios" class="premios-timeline-section">
+            <div class="container timeline-layout">
+
+                <div class="timeline-header">
+                    <span class="seccion-etiqueta-red">RECONOCIMIENTOS</span>
+                    <h2>Trayectoria que nos enorgullece</h2>
                 </div>
 
-                <div class="acordeon-contenedor">
-                    <!-- Política 1 -->
-                    <details class="acordeon-item">
-                        <summary>Política Integral <i class='bx bx-chevron-down'></i></summary>
-                        <div class="acordeon-contenido">
-                            <p>Aquí va el texto completo de la Política Integral de MHC. Describe el compromiso con la calidad, la seguridad en el trabajo y el medio ambiente durante la ejecución de obras civiles...</p>
-                        </div>
-                    </details>
+                <div class="timeline-content">
+                    <div class="timeline-line"></div>
 
-                    <!-- Política 2 -->
-                    <details class="acordeon-item">
-                        <summary>Política de prevención de acoso sexual y laboral <i class='bx bx-chevron-down'></i></summary>
-                        <div class="acordeon-contenido">
-                            <p>En MHC promovemos un ambiente de trabajo sano, seguro y libre de cualquier tipo de acoso o discriminación. (Aquí pegas el texto público de esta política)...</p>
+                    <div class="timeline-items">
+                        <!-- Galardón 1994 -->
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <img src="assets/img/premios/premio-1994.jpg" alt="Presa de Sesquilé" loading="lazy">
+                            <div class="timeline-text">
+                                <span class="timeline-year">1994</span>
+                                <h3>Premio Nacional de Ingeniería</h3>
+                                <p>Construcción de la berma aguas arriba de la presa de Sesquilé. La obra también figura en el brochure por el Premio Internacional Puente de Alcántara.</p>
+                            </div>
                         </div>
-                    </details>
 
-                    <!-- Política 3 -->
-                    <details class="acordeon-item">
-                        <summary>Política de Inclusión <i class='bx bx-chevron-down'></i></summary>
-                        <div class="acordeon-contenido">
-                            <p>Garantizamos igualdad de oportunidades para todos nuestros colaboradores, fomentando la diversidad en nuestros proyectos a nivel nacional...</p>
+                        <!-- Galardón 2012 -->
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <img src="assets/img/premios/premio-2012.jpg" alt="Túnel Falso el Cune" loading="lazy">
+                            <div class="timeline-text">
+                                <span class="timeline-year">2012</span>
+                                <h3>Premio Nacional de Ingeniería</h3>
+                                <p>Diseño y construcción del Túnel Falso el Cune.</p>
+                            </div>
                         </div>
-                    </details>
 
-                    <!-- Política 4 -->
-                    <details class="acordeon-item">
-                        <summary>Política de Derechos Humanos <i class='bx bx-chevron-down'></i></summary>
-                        <div class="acordeon-contenido">
-                            <p>MHC se compromete a respetar, proteger y promover los Derechos Humanos en todas nuestras zonas de influencia y cadenas de suministro...</p>
+                        <!-- Galardón 2019 -->
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <img src="assets/img/premios/premio-2019.jpg" alt="Viaducto El Gran Manglar" loading="lazy">
+                            <div class="timeline-text">
+                                <span class="timeline-year">2019</span>
+                                <h3>Premios de ingeniería y medio ambiente</h3>
+                                <p>Premio Nacional de Ingeniería y Premio Nacional Ambiental Germán Gómez Pinilla por el Viaducto El Gran Manglar.</p>
+                                <a class="timeline-caso" href="proyectos.html#gran-manglar">Ver la ficha del viaducto</a>
+                            </div>
                         </div>
-                    </details>
+                    </div>
                 </div>
+
             </div>
         </section>
     </main>
-
-    <!-- FOOTER CORPORATIVO -->
     <footer class="footer">
         <div class="container footer-content">
-            <div class="footer-logo">
-                <img src="assets/img/logo-mhc.png" alt="MHC Logo" style="max-height: 40px; background: var(--white); padding: 5px; border-radius: 4px;">
-                <p>&copy; 2026 MHC Ingeniería y Construcción. Todos los derechos reservados.</p>
-            </div>
+            <p>MHC Ingeniería y Construcción · Bogotá D.C., Colombia</p>
+            <nav aria-label="Enlaces de pie de página">
+                <a href="sostenibilidad.html#documentos">Políticas e informes</a>
+                <a href="pqrs.html">PQRS / Contacto</a>
+            </nav>
         </div>
     </footer>
 

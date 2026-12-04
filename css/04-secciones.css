@@ -101,14 +101,10 @@
 #mapa-colombia { 
     width: 100%; 
     height: 480px; 
-    background: #e5e5e5;
+    background: #e4eef3;
     z-index: 1; 
     border-radius: 8px;
-    filter: grayscale(100%) contrast(1.1) opacity(0.8); /* Look corporativo */
-    transition: filter 0.3s ease;
 }
-
-#mapa-colombia:hover { filter: grayscale(50%) contrast(1.1) opacity(1); }
 
 /* Columna Derecha: Barras de Progreso */
 .presencia-estadisticas {
@@ -311,4 +307,65 @@
 }
 @media (max-width: 500px) {
     .capacidades-grid { grid-template-columns: 1fr !important; }
+}
+.departamentos-lista {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    list-style: none;
+}
+.departamentos-lista button {
+    width: 100%;
+    padding: 8px;
+    background: var(--white);
+    border: 1px solid #d8dedb;
+    border-radius: 4px;
+    color: var(--text-main);
+    font-size: 0.85rem;
+    text-align: left;
+    cursor: pointer;
+}
+.departamentos-lista button:hover:not(:disabled),
+.departamentos-lista button[aria-pressed="true"] {
+    border-color: var(--mhc-red);
+    background: #f9ece9;
+}
+.departamentos-lista button:disabled { cursor: default; }
+.mapa-leyenda {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    margin-top: 12px;
+    list-style: none;
+    font-size: 0.8rem;
+}
+.mapa-leyenda li { display: inline-flex; gap: 6px; align-items: center; }
+.mapa-leyenda span { width: 12px; height: 12px; flex: none; }
+.leyenda-departamento { background: #eab0a8; border: 1px solid #667a71; }
+.leyenda-obra { background: #297cb3; border-radius: 50%; }
+.mapa-vista-nacional {
+    margin-top: 12px;
+    padding: 6px 10px;
+    background: var(--white);
+    color: var(--text-main);
+    border: 1px solid #d8dedb;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.mapa-vista-nacional:disabled { cursor: default; }
+.capacidad-box p { margin-top: 10px; }
+
+.sostenibilidad-section { padding: clamp(55px, 8vw, 96px) 0; background: var(--bg-light); }
+.sostenibilidad-layout {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+    gap: 28px;
+}
+.sostenibilidad-layout h2 { font-size: clamp(1.7rem, 4vw, 2.5rem); }
+.sostenibilidad-layout ul { list-style: none; display: grid; gap: 12px; }
+.sostenibilidad-layout li {
+    padding: 14px 18px;
+    border-left: 3px solid var(--mhc-red);
+    background: var(--white);
+    line-height: 1.55;
 }

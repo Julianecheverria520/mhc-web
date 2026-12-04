@@ -133,3 +133,6 @@
     .portfolio-text { max-width: 100%; }
     .portfolio-carousel { width: 100%; }
 }
+.portfolio-carousel { min-width: 0; }
+.proyecto-card { min-width: min(100%, 260px); }
+.proyecto-info p { margin-bottom: 15px; }

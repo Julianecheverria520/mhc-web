@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Información para presentar peticiones, quejas, reclamos y sugerencias.">
+    <title>PQRS / Contacto | MHC Ingeniería y Construcción</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <link rel="stylesheet" href="css/01-global.css">
+    <link rel="stylesheet" href="css/02-header.css">
+    <link rel="stylesheet" href="css/04-secciones.css">
+    <link rel="stylesheet" href="css/05-proyectos.css">
+    <link rel="stylesheet" href="css/06-contacto.css">
+    <link rel="stylesheet" href="css/07-empresa.css">
+</head>
+<body>
+    <header class="header scrolled">
+        <div class="container">
+            <a href="index.html" class="logo" aria-label="Inicio MHC">
+                <img src="assets/img/logo-mhc.png" alt="MHC Ingeniería y Construcción">
+            </a>
+            <nav class="navbar" aria-label="Navegación principal">
+                <ul class="nav-links">
+                    <li><a href="nosotros.html">MHC</a></li>
+                    <li><a href="proyectos.html">Proyectos</a></li>
+                    <li><a href="index.html#premios">Reconocimientos</a></li>
+                    <li><a href="capacidades.html">Capacidades</a></li>
+                    <li><a href="sostenibilidad.html">Sostenibilidad</a></li>
+                </ul>
+            </nav>
+            <a href="pqrs.html" class="btn-header-outline" aria-current="page">PQRS / Contacto</a>
+        </div>
+    </header>
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>PQRS / Contacto</h1>
+                <p>Información para presentar peticiones, quejas, reclamos y sugerencias.</p>
+            </div>
+        </section>
+        <section id="contacto" class="contacto-section" aria-labelledby="titulo-pqrs">
+            <div class="container pqr-grid">
+                <div class="pqr-info">
+                    <h2 id="titulo-pqrs">Peticiones, quejas, reclamos y sugerencias</h2>
+                    <p>Este espacio está destinado a solicitudes sobre MHC y sus proyectos.</p>
+                    <p><strong>Sede principal</strong><br>Bogotá D.C., Colombia</p>
+                </div>
+                <form id="formPQR" class="formulario" aria-describedby="estado-pqrs">
+                    <p id="estado-pqrs"><strong>Radicación en línea pendiente de habilitación.</strong> El formulario estará disponible cuando se confirme el canal de atención.</p>
+                    <fieldset disabled>
+                        <legend>Datos de la solicitud</legend>
+                        <label for="nombre">Nombre completo o razón social</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                        <label for="correo">Correo electrónico</label>
+                        <input type="email" id="correo" name="correo" required>
+                        <label for="tipo-solicitud">Tipo de solicitud</label>
+                        <select id="tipo-solicitud" name="tipo-solicitud" required>
+                            <option value="" disabled selected>Selecciona un tipo</option>
+                            <option value="peticion">Petición</option>
+                            <option value="queja">Queja</option>
+                            <option value="reclamo">Reclamo</option>
+                            <option value="sugerencia">Sugerencia</option>
+                        </select>
+                        <label for="mensaje">Descripción de la solicitud</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+                        <button type="submit" class="btn-primary">Radicar solicitud</button>
+                    </fieldset>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>MHC Ingeniería y Construcción · Bogotá D.C., Colombia</p>
+            <nav aria-label="Enlaces de pie de página">
+                <a href="sostenibilidad.html#documentos">Políticas e informes</a>
+                <a href="pqrs.html">PQRS / Contacto</a>
+            </nav>
+        </div>
+    </footer>
+
+</body>
+</html>
